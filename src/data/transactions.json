@@ -1,0 +1,128 @@
+[
+  {
+    "id": "txn1",
+    "userId": "1",
+    "type": "income",
+    "amount": 3500,
+    "category": "Salary",
+    "date": "2024-07-01T10:00:00Z",
+    "description": "Monthly salary"
+  },
+  {
+    "id": "txn2",
+    "userId": "1",
+    "type": "expense",
+    "amount": 1200,
+    "category": "Rent",
+    "date": "2024-07-01T12:00:00Z",
+    "description": "Apartment rent"
+  },
+  {
+    "id": "txn3",
+    "userId": "1",
+    "type": "expense",
+    "amount": 75.5,
+    "category": "Food",
+    "date": "2024-07-02T18:30:00Z",
+    "description": "Grocery shopping"
+  },
+  {
+    "id": "txn4",
+    "userId": "1",
+    "type": "expense",
+    "amount": 50,
+    "category": "Transport",
+    "date": "2024-07-03T08:00:00Z",
+    "description": "Gasoline"
+  },
+  {
+    "id": "txn5",
+    "userId": "1",
+    "type": "income",
+    "amount": 500,
+    "category": "Freelance",
+    "date": "2024-07-05T14:00:00Z",
+    "description": "Web design project"
+  },
+  {
+    "id": "txn6",
+    "userId": "1",
+    "type": "expense",
+    "amount": 120,
+    "category": "Shopping",
+    "date": "2024-07-06T16:45:00Z",
+    "description": "New clothes"
+  },
+  {
+    "id": "txn7",
+    "userId": "1",
+    "type": "expense",
+    "amount": 45,
+    "category": "Entertainment",
+    "date": "2024-07-07T20:00:00Z",
+    "description": "Movie tickets"
+  },
+  {
+    "id": "txn8",
+    "userId": "1",
+    "type": "expense",
+    "amount": 85,
+    "category": "Utilities",
+    "date": "2024-07-10T09:00:00Z",
+    "description": "Electricity bill"
+  },
+  {
+    "id": "txn9",
+    "userId": "1",
+    "type": "expense",
+    "amount": 25,
+    "category": "Food",
+    "date": "2024-06-28T12:30:00Z",
+    "description": "Lunch with colleagues"
+  },
+  {
+    "id": "txn10",
+    "userId": "1",
+    "type": "income",
+    "amount": 3500,
+    "category": "Salary",
+    "date": "2024-06-01T10:00:00Z",
+    "description": "Monthly salary"
+  },
+  {
+    "id": "txn1792828718497",
+    "userId": "2",
+    "type": "expense",
+    "amount": 50000,
+    "category": "Rent",
+    "date": "2026-10-24T07:58:03.159Z",
+    "description": "rent"
+  },
+  {
+    "id": "txn1792828737314",
+    "userId": "2",
+    "type": "expense",
+    "amount": 10000,
+    "category": "Food",
+    "date": "2026-10-24T07:58:42.385Z",
+    "description": "food"
+  },
+  {
+    "id": "txn1797704549822",
+    "userId": "4",
+    "type": "expense",
+    "amount": 20000,
+    "category": "Food",
+    "date": "2026-12-19T18:22:14.528Z",
+    "description": "food"
+  },
+  {
+    "id": "txn1797704621726",
+    "userId": "4",
+    "type": "income",
+    "amount": 15000,
+    "category": "Investment",
+    "date": "2026-12-19T18:22:47.718Z",
+    "description": "food"
+  }
+]

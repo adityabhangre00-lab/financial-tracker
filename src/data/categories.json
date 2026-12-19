@@ -1,0 +1,19 @@
+{
+  "income": [
+    { "name": "Salary", "icon": "Landmark" },
+    { "name": "Freelance", "icon": "Briefcase" },
+    { "name": "Investment", "icon": "TrendingUp" },
+    { "name": "Gift", "icon": "Gift" },
+    { "name": "Other", "icon": "DollarSign" }
+  ],
+  "expense": [
+    { "name": "Rent", "icon": "Home" },
+    { "name": "Food", "icon": "Utensils" },
+    { "name": "Transport", "icon": "Car" },
+    { "name": "Shopping", "icon": "ShoppingBag" },
+    { "name": "Health", "icon": "HeartPulse" },
+    { "name": "Entertainment", "icon": "Clapperboard" },
+    { "name": "Utilities", "icon": "Zap" },
+    { "name": "Other", "icon": "FileText" }
+  ]
+}
